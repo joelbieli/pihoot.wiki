@@ -1,4 +1,3 @@
-# Retrospective: Sprint #1
 ## Positives
 - Pi-Frontend API einfach
 - Guter Fortschritt mit REST API
