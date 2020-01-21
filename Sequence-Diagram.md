@@ -1,11 +1,9 @@
-# Diagrams
+# Sequence Diagram
 
-## Sequence Diagram
-
-### Image
+## Image
 ![sequence_diagram](https://user-images.githubusercontent.com/34673868/72791893-621b1a80-3c38-11ea-93e9-9369ba5fd889.png)
 
-### Code
+## Code
 ```mermaid
     sequenceDiagram
         participant F as Frontend
