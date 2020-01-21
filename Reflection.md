@@ -4,7 +4,11 @@ This document contains the reflection of each team member explaining the hardshi
 
 ## Joel Bieli
 
-TODO(joelbieli): Add reflection
+This project was certainly a learning experience for me. Not only did I learn a lot about Scrum and especially about being a scrum master but also about coordinating a team project, managing features and the communication between team members.
+
+Since we had some trouble getting the websockets working between the backend and the RaspberryPis, we decided to go with another option, ZermoMQ. ZeroMQ is mainly a messaging queue library, that we chose for its convenient zero setup philosophy and socket API. The socket API helped a lot with its convenient routing feature. Since Spring has no official support for ZeroMQ, I had to find a way to integrate the publisher socket into Spring. This led me to learn how to manage the lifecycle of a bean in spring.
+
+I am proud of the product we've created and the solutions we employed to solve the various problems, that lay in our way. I am also proud of the team since the have spent a considerable amount of their free time to get the project finished.
 
 ## Kian Gribi
 
