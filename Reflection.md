@@ -16,4 +16,14 @@ I have to say, now that the project is done I am really proud of the end result 
 
 ## Milo Eiermann
 
-TODO(miloe): Add reflection
+### The good
+Working with scrum gave the Project a lot of structure. Every task was clearly asigned to someone and with that we managed to develop a really good endproduct. I think everybody on our team is very satisfied with how it turned out.
+
+I really enjoyed working with scrum. I think the retrospective and the strcutred planing o every sprint really helps me with my otherwise a bit deorganised working style.
+
+Since we used technologies that I never worked with before I learned alot during this Project.
+
+### The Bad
+I understand the concept behind git but I just always manage to mess up pushes, so I messed up our codebase twice during this project. I was also sick on the first sprint and on a few other days. Therefore I first had to catch up with all the code that was already written and with the planning that they finished.
+
+Although I liked scrum a lot the meetings were very long in comparison to the sprint itself but I guess that was fine to get some practice with it.
