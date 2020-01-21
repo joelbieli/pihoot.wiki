@@ -12,6 +12,7 @@
 ### When using GPIO
 - Build your device like shown here
 <img width="702" alt="Annotation 2020-01-21 093725" src="https://user-images.githubusercontent.com/31879715/72792940-18333400-3c3a-11ea-8de9-d904341787cc.png">
+
 - Go to the Pi codebase under pihoot/pi and change all ocurences of "SenseHatButtonManager" with "GPIOButtonManager" and "SenseHatLedManager" with "GPIOLedManager" if present in the "gamemanager.py".
 - Execute "main.py" by using the following command "python3 main.py"
 - The Pi should now show the startup animation and is attempting to connect to the server.
