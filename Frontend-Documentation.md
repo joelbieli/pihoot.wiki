@@ -1,4 +1,4 @@
-# Pihoot Frontend
+# Frontend
 
 ## Quick Start Guide
 
